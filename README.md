@@ -38,7 +38,3 @@ ros2 launch ur5_moveit_scripts ur5_mock_moveit.launch.py
 All mock demo clients now verify the active model is UR5 **mock hardware** before
 creating a motion interface. Do not use the old UR5 goal/home/pick-place commands
 for a physical robot. See [validation results](docs/ur7e_validation.md).
-
-## Repository Link
-
-Public GitHub repository: https://github.com/TUENZE/mobile-manipulator-wbc-qp-rl
